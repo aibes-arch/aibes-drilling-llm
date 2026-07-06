@@ -1,0 +1,12 @@
+{
+  "drilling_sft": {
+    "file_name": "drilling_sft.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "system": "system"
+    }
+  }
+}

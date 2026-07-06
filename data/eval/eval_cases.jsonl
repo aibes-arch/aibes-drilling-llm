@@ -1,0 +1,20 @@
+{"input": "WOB=85kN, RPM=110rpm, SPP=17MPa, FlowIn=32L/s, HookSpeed=0m/min, ROP=11m/h", "expected": "钻进"}
+{"input": "WOB=0kN, RPM=0rpm, SPP=0MPa, FlowIn=0L/s, HookSpeed=12m/min, ROP=0m/h", "expected": "起钻"}
+{"input": "WOB=0kN, RPM=0rpm, SPP=0MPa, FlowIn=0L/s, HookSpeed=-15m/min, ROP=0m/h", "expected": "下钻"}
+{"input": "WOB=0kN, RPM=0rpm, SPP=15MPa, FlowIn=30L/s, HookSpeed=0m/min, ROP=0m/h", "expected": "循环"}
+{"input": "WOB=5kN, RPM=80rpm, SPP=12MPa, FlowIn=25L/s, HookSpeed=0.3m/min, ROP=0.5m/h", "expected": "划眼"}
+{"input": "WOB=0kN, RPM=0rpm, SPP=0MPa, FlowIn=0L/s, HookSpeed=0m/min, ROP=0m/h", "expected": "接单根"}
+{"input": "出口流量持续高于入口流量，泥浆池体积增加，立管压力下降", "expected": "溢流风险"}
+{"input": "入口流量正常，出口流量下降，泥浆池体积减少，泵压下降", "expected": "漏失风险"}
+{"input": "返出泥浆含气泡，泥浆密度降低，气测全烃值升高", "expected": "气侵风险"}
+{"input": "大钩负荷明显高于正常悬重，转盘扭矩增大，钻具无法上提，泵压升高", "expected": "卡钻风险"}
+{"input": "井径扩大，起下钻遇阻遇卡，扭矩摩阻持续升高，返出大块坍塌岩屑", "expected": "井壁失稳风险"}
+{"input": "WOB=120kN, RPM=90rpm, SPP=19MPa, FlowIn=40L/s, HookSpeed=-0.2m/min, ROP=8m/h", "expected": "钻进"}
+{"input": "WOB=0kN, RPM=0rpm, SPP=0MPa, FlowIn=0L/s, HookSpeed=0m/min, ROP=0m/h", "expected": "静止"}
+{"input": "出口流量增加，池体积增加，泵压下降", "expected": "溢流风险"}
+{"input": "出口流量减少，池体积减少，泵压下降", "expected": "漏失风险"}
+{"input": "起钻时灌入量小于起出钻具体积，井口液面下降", "expected": "溢流风险"}
+{"input": "下钻时灌浆量大于排代量，液面不降反升", "expected": "溢流风险"}
+{"input": "接单根时压力传感器无信号，未起出立柱而无返出", "expected": "漏失风险"}
+{"input": "钻速突然加快，气测值升高，返出密度降低", "expected": "溢流风险"}
+{"input": "钻具静止后上提困难，循环正常，渗透砂岩段", "expected": "卡钻风险"}

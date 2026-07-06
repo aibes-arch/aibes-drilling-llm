@@ -1,0 +1,47 @@
+### 模型配置（Qwen2.5-7B-Instruct，24GB 显存 QLoRA）
+model_name_or_path: Qwen/Qwen2.5-7B-Instruct
+template: qwen
+
+### 训练阶段与方法
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 64
+lora_alpha: 128
+lora_dropout: 0.05
+
+### 量化（QLoRA）
+quantization_bit: 4
+quantization_method: bitsandbytes
+double_quantization: true
+
+### 数据集
+dataset: drilling_sft
+cutoff_len: 2048
+max_samples: 100000
+overwrite_cache: true
+preprocessing_num_workers: 8
+
+### 输出
+output_dir: saves/qwen2_5_7b_qlora
+logging_steps: 10
+save_steps: 100
+plot_loss: true
+overwrite_output_dir: true
+
+### 训练超参
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 0.0001
+num_train_epochs: 3.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+fp16: true
+
+### 验证
+val_size: 0.1
+per_device_eval_batch_size: 1
+evaluation_strategy: steps
+eval_steps: 100
+load_best_model_at_end: true
